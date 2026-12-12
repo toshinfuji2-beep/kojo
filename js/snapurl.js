@@ -1,0 +1,1 @@
+const r=[];function u(t,e=r){if(typeof t!="string"||!t||t.length>2e3)return null;let n;try{n=new URL(t)}catch{return null}return n.protocol!=="https:"||!n.hostname||n.username||n.password||e.length&&!e.includes(n.origin)?null:{href:n.href,origin:n.origin,host:n.host}}export{r as RETURN_ORIGINS,u as safeReturn};
