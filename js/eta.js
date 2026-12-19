@@ -1,0 +1,1 @@
+const S=180,c=2,a=5;function u(t,n){if(!Array.isArray(t)||t.length<2||!(n>=0))return null;const o=t.slice(-5),e=o.reduce((r,l)=>r+l,0)/o.length;return Math.round(e*n/1e3)}const x=(t,n=180)=>t!=null&&t>n,M=t=>t==null?"":t<60?"1\u5206\u672A\u6E80":"\u7D04"+Math.ceil(t/60)+"\u5206";export{c as MIN_SAMPLES,S as SLOW_SEC,u as etaSec,M as etaText,x as tooSlow};
