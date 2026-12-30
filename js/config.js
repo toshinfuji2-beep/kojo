@@ -1,0 +1,1 @@
+const s={url:"https://apumbuvkkdldscyearnz.supabase.co",key:"sb_publishable_4F2K0qQ92YCCB4GUHaFnig_86GTQX6L"},e={url:"https://pos-system-seven-weld.vercel.app/api/sso",clientId:"kojo",joinClientId:"kojo-join"};export{e as STAFF_SSO,s as SUPABASE};
